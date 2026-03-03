@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create vite@latest . -- --template react)",
+      "Bash(echo \"PATH: $PATH\")",
+      "Bash(wsl -d Ubuntu -- bash -c \"node --version && npm --version\")",
+      "Bash(wsl -d Ubuntu -- bash -c \"cd /mnt/c/Users/barbe/claude-projects/financial-website && npm create vite@latest . -- --template react --yes 2>&1\")",
+      "Bash(wsl -d Ubuntu -- bash -c \"curl -fsSL https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash\")",
+      "Bash(wsl -d Ubuntu -- bash -c 'export NVM_DIR=\"\"$HOME/.nvm\"\" && [ -s \"\"$NVM_DIR/nvm.sh\"\" ] && . \"\"$NVM_DIR/nvm.sh\"\" && nvm install 22 && nvm use 22 && node --version && npm --version')",
+      "Bash(wsl -d Ubuntu -- bash -ic 'nvm install 22 2>&1')",
+      "Bash(wsl -d:*)",
+      "Bash(curl -s http://localhost:5173 -o /dev/null -w \"%{http_code}\")",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(cmd.exe /c \"gh auth status\")",
+      "Bash(cmd.exe /c \"gh --version && gh auth status\")",
+      "Bash(powershell.exe -Command \"gh auth status\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe'' api user --jq ''.login + \"\",\"\" + .name + \"\",\"\" + .email''\")",
+      "Bash(powershell.exe -Command \"& ''C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe'' api user --jq ''.login,.name,.email''\")"
+    ]
+  }
+}
